@@ -2,10 +2,10 @@ How to add this guide to founder-toolkit (GitHub website, no code needed)
 
 1. Open github.com/TheBuildEngineer01/founder-toolkit
 2. Click "Add file" > "Upload files".
-3. Drag the whole "white-friday-dm-readiness" folder in.
-4. Commit message: "Add White Friday DM readiness checklist". Click "Commit changes".
+3. Drag the whole "clinic-ai-receptionist" folder in.
+4. Commit message: "Add clinic AI receptionist setup guide". Click "Commit changes".
 5. Open the root README.md, click the pencil icon, and add this row to the guides table:
 
-| White Friday DM Readiness Checklist | Online sellers expecting a sale-week DM flood | [Open](./white-friday-dm-readiness/) |
+| Clinic AI Receptionist Setup | Clinics losing patients to missed calls | [Open](./clinic-ai-receptionist/) |
 
 6. Commit.
