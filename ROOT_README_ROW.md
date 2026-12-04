@@ -1,3 +1,3 @@
 Add this row to the guides table in the root README of founder-toolkit:
 
-| [Property lead follow-up checklist](./property-lead-follow-up-checklist/) | Real estate | Reply in 5 minutes, qualify, book visits and follow up for 30 days |
+| [Friday rush WhatsApp ordering checklist](./friday-rush-whatsapp-ordering-checklist/) | Restaurants | Answer every WhatsApp order in the 5:30–8:30 PM peak, confirm cleanly, send to kitchen |
